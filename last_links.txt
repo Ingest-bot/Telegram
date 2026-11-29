@@ -1,6 +1,3 @@
-https://www.walla.co.il/news/israel/383963117
-https://www.walla.co.il/news/military/383963118
-https://www.walla.co.il/news/israel/383963120
 https://www.walla.co.il/news/israel/383963121
 https://hamal.co.il/main/גוש-השינוי-הפיל-את-החוק-להקפאת-מעצרי-העריקים-291309
 https://www.walla.co.il/news/israel/383963123
@@ -498,3 +495,6 @@ https://www.walla.co.il/news/israel/383963650
 https://hamal.co.il/main/זוכת-האח-הגדול-בשינוי-משמעותי-החלטתי-להיפרד-291762
 https://hamal.co.il/main/כלב-נשך-291769
 https://hamal.co.il/main/חילוץ-בתנאים-מורכבים-אימון-של-מערך-הטכנולוגיה-והאחזקה-בפיקו-291770
+https://www.walla.co.il/news/military/383963655
+https://hamal.co.il/main/הרמטכל-על-האלימות-ביוש-291771
+https://hamal.co.il/main/תקיפת-עובדי-חברת-החשמל-בבנימין-הוארך-מעצרם-של-9-חשודים-291772
