@@ -1,7 +1,3 @@
-https://www.walla.co.il/news/law-news/383963138
-https://www.walla.co.il/news/israel/383963139
-https://hamal.co.il/main/יש-הסכמה-התקדמות-משמעותית-בין-איזנקוט-ליברמן-והחרדים-291346
-https://hamal.co.il/main/הצהרת-רהמ-נתניהו--שידור-ישיר-מהכנסת-291349
 https://www.walla.co.il/news/law-news/383963140
 https://www.walla.co.il/news/law/383963141
 https://www.walla.co.il/news/military/383962979
@@ -498,3 +494,7 @@ https://www.walla.co.il/news/politics/383963668
 https://hamal.co.il/main/חודשיים-אחרי-שהתאבדה-בתו-של-השחקן-על-המסך-291776
 https://www.walla.co.il/news/israel/383963670
 https://www.walla.co.il/news/israel/383963671
+https://www.walla.co.il/news/israel/383963672
+https://www.walla.co.il/sheva/south-news/383963673
+https://www.walla.co.il/news/world/383963676
+https://hamal.co.il/main/פריצת-דרך-במגעים-ישר-ויהדות-התורה-מנסחות-הסכם-291778
