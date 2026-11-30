@@ -1,6 +1,3 @@
-https://www.walla.co.il/tech/science/383962756
-https://www.walla.co.il/travel/news-travel/383963143
-https://hamal.co.il/main/הפרקליטות-נחשפה-היום-בקלונה-ככנופיית-עבריינים-מהסוג-הגרוע-בי-291364
 https://hamal.co.il/main/יום-חקיקה-מוצלח-נוסף-לגוש-השינוי-והתיקון-ארבע-הצעות-חוק-מרכ-291365
 https://hamal.co.il/main/דיווח-מיכלית-נפגעה-מפיצוץ-כטב״ם-בים-האדום-291366
 https://www.walla.co.il/news/israel/383963177
@@ -498,3 +495,6 @@ https://www.walla.co.il/tech/science/383963310
 https://www.walla.co.il/news/donotmiss/383963605
 https://www.walla.co.il/travel/news-travel/3876048
 https://hamal.co.il/main/טראמפ-על-השימוש-האיראני-בסטארלינק-לתקיפות-זה-אפשרי-291801
+https://www.walla.co.il/news/world/383963709
+https://www.walla.co.il/news/donotmiss/383963591
+https://hamal.co.il/main/קים-גונג-און-קרא-להרחיב-את-הכשרת-הכוחות-להפעלת-טילים-ומערכו-291803
