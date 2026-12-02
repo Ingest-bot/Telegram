@@ -1,7 +1,3 @@
-https://www.walla.co.il/news/israel/383963472
-https://www.walla.co.il/news/law/383963463
-https://www.walla.co.il/news/israel/383963511
-https://www.walla.co.il/healthy/health-news/383963384
 https://www.walla.co.il/news/world/383963500
 https://hamal.co.il/main/מזג-האוויר-היום-מעונן-חלקית-עם-גשם-מקומי-בצפון-ובמרכז-הים-ג-291690
 https://hamal.co.il/main/לאחר-ההצעה-לאחדות-בגוש-השינוי-דוחים-את-רעיון-הרוטציה-עם-נתנ-291691
@@ -498,3 +494,7 @@ https://www.walla.co.il/news/military/383964138
 https://hamal.co.il/main/מזכל-נאטו-מזהיר-את-רוסיה-הם-יודעים-מה-הקווים-האדומים-שלנ-292085
 https://hamal.co.il/main/ניצלנו-את-ההפתעות-במלחמה-ההכרזה-הדרמטית-של-מנכ״ל-משרד-הבי-292084
 https://hamal.co.il/main/עתירת-טיבי״הגיבוי-של-איזנקוט-הוא-אות-קין״-292082
+https://www.walla.co.il/news/law/383964143
+https://www.walla.co.il/news/israel/383964145
+https://hamal.co.il/main/חשודים-בחטיפת-תושב-איו״ש-נעצרו-292086
+https://hamal.co.il/main/כץ-נגד-האופוזיציה-מקימים-ממשלה-כדי-למנוע-תקיפה-באיראן-292087
