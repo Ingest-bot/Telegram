@@ -1,5 +1,3 @@
-https://www.walla.co.il/news/world/383963843
-https://www.walla.co.il/news/world/383963846
 https://www.walla.co.il/news/israel/383963848
 https://www.walla.co.il/news/world/383963849
 https://www.walla.co.il/news/israel/383963850
@@ -498,3 +496,5 @@ https://www.walla.co.il/news/world/383964536
 https://www.walla.co.il/news/israel/383964534
 https://hamal.co.il/main/דרס-5-ערבים-כנקמה-על-7-באוקטובר-האישום-נגד-תושב-קריית-אתא-292335
 https://hamal.co.il/main/דרס-5-ערבים-כנקמה-על-7-באוקטובר-האישום-נגד-תושב-קרית-אתא-292334
+https://www.walla.co.il/news/israel/383964538
+https://hamal.co.il/main/מי-הכי-קטן-מי-הכי-גדול-וממי-צריך-להיזהר-מדריך-לעקרבי-ישראל-292330
