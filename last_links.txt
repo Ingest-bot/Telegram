@@ -1,8 +1,3 @@
-https://www.walla.co.il/news/politics/383965099
-https://www.walla.co.il/news/opinions/3878868
-https://www.walla.co.il/news/politics/383965102
-https://hamal.co.il/main/מחקר-ענק-בדק-למי-מתים-יותר-חולים---לרופאים-או-לרופאות-292868
-https://hamal.co.il/main/סופי-הקניון-הגדול-בפתח-תקווה-ייפתח-בשבת-292871
 https://www.walla.co.il/news/world/383965105
 https://www.walla.co.il/news/israel/383965107
 https://hamal.co.il/main/אזרח-חולץ-בנחל-שורק-סמוך-לצרעה-לאחר-שהתהפך-עם-רכבו-ונלכד-292873
@@ -498,3 +493,8 @@ https://www.walla.co.il/news/opinions/383965523
 https://www.walla.co.il/news/law/383965667
 https://hamal.co.il/main/חדשות-השבת-293373
 https://www.walla.co.il/news/world/383965669
+https://www.walla.co.il/news/politics/383965671
+https://www.walla.co.il/news/israel/383965672
+https://hamal.co.il/main/איזנקוט-קיים-פגישות-עבודה-עם-ראשי-השבכ-והמוסד-293374
+https://hamal.co.il/main/בכירים-בבית-הלבן-טרם-נקבע-מועד-לפגישת-איזנקוט-וטראמפ---שייו-293376
+https://hamal.co.il/main/סגן-נשיא-ארהב-שוחח-עם-ליברמן-ובירך-אותו-על-כניסתו-לתפקיד-293377
