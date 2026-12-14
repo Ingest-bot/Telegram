@@ -1,8 +1,3 @@
-https://www.walla.co.il/news/politics/383965386
-https://www.walla.co.il/news/politics/383965385
-https://www.walla.co.il/news/world/383965391
-https://www.walla.co.il/news/israel/383965392
-https://www.walla.co.il/news/world/383965374
 https://www.walla.co.il/news/world/383965381
 https://www.walla.co.il/news/world/383965393
 https://www.walla.co.il/healthy/health-news/383963782
@@ -498,3 +493,8 @@ https://www.walla.co.il/news/world/383965907
 https://www.walla.co.il/news/politics/383965904
 https://hamal.co.il/main/הממשלה-מתנפחת-293646
 https://hamal.co.il/main/חריג-מטול-רקטת-מטאדור-צהלית-אותרה-באום-אל-פחם-293647
+https://www.walla.co.il/sheva/south-news/383965910
+https://hamal.co.il/main/הממשלה-אישרה-את-הקמת-ועדת-החקירה-הממלכתית-293650
+https://hamal.co.il/main/השכן-ביקש-שיקרא-לאביו---וחיכה-עם-אלה-אישום-נגד-תושב-צפת-293651
+https://hamal.co.il/main/כלב-חולץ-משריפה-שפרצה-בדירה-בחיפה-293652
+https://hamal.co.il/main/התרחיש-שיביא-את-שס-לקואליציה--גדולי-ישראל-יכריעו-293655
