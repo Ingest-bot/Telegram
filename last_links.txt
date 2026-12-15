@@ -1,6 +1,3 @@
-https://www.walla.co.il/news/world/383965624
-https://hamal.co.il/main/שני-הרוגים-ופצוע-אחד-בתקיפה-של-חיל-האוויר-בעזה-293305
-https://www.walla.co.il/news/world/383965628
 https://www.walla.co.il/news/world/383965627
 https://hamal.co.il/main/פחות-שני-בני-אדם-נפגעו-באירוע-ירי-במרכז-האיסלאמי-ויסקונסין-293308
 https://hamal.co.il/main/שר-החוץ-יאיר-לפיד-שוחח-לפני-זמן-קצר-עם-שר-החוץ-המצרי-293309
@@ -498,3 +495,6 @@ https://www.walla.co.il/news/world/383966160
 https://www.walla.co.il/news/world/383966162
 https://www.walla.co.il/news/israel/383966163
 https://hamal.co.il/main/רוסיה-ואוקראינה-החלו-בחילופי-השבויים-הגדולים-ביותר-מפרוץ-המל-293991
+https://www.walla.co.il/news/world/383966166
+https://www.walla.co.il/news/politics/383966133
+https://www.walla.co.il/news/politics/383966169
