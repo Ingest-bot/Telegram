@@ -1,8 +1,3 @@
-https://www.walla.co.il/news/world/383965665
-https://www.walla.co.il/news/opinions/383965523
-https://www.walla.co.il/news/law/383965667
-https://hamal.co.il/main/חדשות-השבת-293373
-https://www.walla.co.il/news/world/383965669
 https://www.walla.co.il/news/politics/383965671
 https://www.walla.co.il/news/israel/383965672
 https://hamal.co.il/main/איזנקוט-קיים-פגישות-עבודה-עם-ראשי-השבכ-והמוסד-293374
@@ -498,3 +493,8 @@ https://www.walla.co.il/news/donotmiss/383966111
 https://www.walla.co.il/news/politics/383966213
 https://www.walla.co.il/news/world/383966221
 https://www.walla.co.il/news/politics/383966225
+https://www.walla.co.il/news/world/383966227
+https://www.walla.co.il/news/world/383966229
+https://www.walla.co.il/news/world/383966230
+https://www.walla.co.il/news/world/383966231
+https://www.walla.co.il/news/world/383966236
