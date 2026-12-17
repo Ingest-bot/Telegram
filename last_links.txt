@@ -1,10 +1,3 @@
-https://www.walla.co.il/news/israel/383965863
-https://www.walla.co.il/news/military/383965855
-https://www.walla.co.il/news/world/383965864
-https://www.walla.co.il/news/israel/383965839
-https://www.walla.co.il/news/law/383965868
-https://www.walla.co.il/news/world/383965856
-https://www.walla.co.il/news/world/383965858
 https://www.walla.co.il/news/world/383965850
 https://www.walla.co.il/news/world/383965857
 https://www.walla.co.il/news/world/383965874
@@ -498,3 +491,10 @@ https://www.walla.co.il/news/israel/383966431
 https://hamal.co.il/main/התקרית-במוצב-האום-כך-נערך-פיקוד-הצפון-עד-להשלמת-התחקיר-294211
 https://hamal.co.il/main/איבדה-הכרה-במהלך-נהיגה-בת-40-במצב-קשה-294230
 https://hamal.co.il/main/אביו-של-אלון-שמריז-נגד-תחקיר-צהל-המפקדים-העידו-עדות-שקר-294234
+https://www.walla.co.il/news/military/383966434
+https://www.walla.co.il/news/world/383966437
+https://www.walla.co.il/news/israel/383966438
+https://hamal.co.il/main/פרסום-ראשון-294241
+https://hamal.co.il/main/אף-פעם-לא-מאוחר-בן-98-קבע-שיא-גינס-בשכיבות-סמיכה-294240
+https://hamal.co.il/main/תוצאות-חריגות-במצב-הזיהום-בנחלים-בצפון-הארץ--כל-הנתונים-294242
+https://hamal.co.il/main/עזבה-משרה-החלומית-על-כמה-כסף-מוותרת-שקד-בדרך-למינוי-החדש-294250
