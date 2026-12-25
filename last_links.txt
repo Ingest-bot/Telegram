@@ -1,7 +1,3 @@
-https://www.walla.co.il/news/israel/383967156
-https://www.walla.co.il/news/politics/383967157
-https://hamal.co.il/main/כוכב-הסופרנוס-ריצרד-פורטנו-הלך-לעולמו-בגיל-79-295146
-https://hamal.co.il/main/אלמוג-כהן-המחאות-יגיעו-גם-מחוץ-לבית-היועמשיתהאזינו-לריאי-295147
 https://hamal.co.il/main/יבנה-בן-30-נפל-מגובה-באתר-בנייה-פונה-תוך-כדי-החייאה-295148
 https://www.walla.co.il/news/military/383967161
 https://hamal.co.il/main/חור-תולעת-ומסע-בזמן-האם-מי-שיעבור-דרכו-יגיע-לעתיד-295150
@@ -498,3 +494,7 @@ https://hamal.co.il/main/בזמן-הפסקת-האש-לחג-המולד-מאות-�
 https://www.walla.co.il/news/opinions/383967576
 https://www.walla.co.il/news/world/383967716
 https://hamal.co.il/main/המסר-לוושינגטון-איזנקוט-ולפיד-מנסים-להחזיר-את-הדמוקרטים-295635
+https://www.walla.co.il/news/israel/383967749
+https://www.walla.co.il/news/military/383967751
+https://hamal.co.il/main/לוחמי-גדוד-קרקל-מאחלים-לכם-שבת-שלום-295636
+https://hamal.co.il/main/המפכל-הנחיתי-לקדם-אכיפה-פלילית-נגד-מתפרעים-רעולי-פנים-295641
