@@ -1,7 +1,3 @@
-https://www.walla.co.il/news/politics/383967141
-https://hamal.co.il/main/פה-אני-קובע-מי-משחק-העימות-שהוביל-להשעיית-אלי-דסה-295238
-https://hamal.co.il/main/דיווח-צהל-ושבכ-השמידו-שני-אתרים-לייצור-אמצעי-לחימה-בעזה-295241
-https://hamal.co.il/main/אחרי-המירוץ-לפוליטיקה-נטעלי-שם-טוב-חוזרת-למסך-הטלוויזיה-295243
 https://hamal.co.il/main/לשכת-נתניהו-טוענת-תוכנית-התקיפה-באיראן-הוצגה-במלואה-לאיזנקו-295245
 https://www.walla.co.il/news/israel/383967206
 https://www.walla.co.il/sheva/south-news/383967207
@@ -498,3 +494,7 @@ https://hamal.co.il/main/גבר-נורה-295694
 https://hamal.co.il/main/פצועים-אנוש-וקשה-בתאונת-דרכים-בכביש-1-295696
 https://www.walla.co.il/news/world/383967800
 https://hamal.co.il/main/בכיר-מועצת-השלום-לוואלה-קושנר-לא-נפגש-עם-בכיר-חמאס-295700
+https://www.walla.co.il/news/world/383967727
+https://www.walla.co.il/news/israel/383967805
+https://www.walla.co.il/news/israel/383967797
+https://www.walla.co.il/news/world/383967801
