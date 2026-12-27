@@ -1,6 +1,3 @@
-https://www.walla.co.il/news/world/383967565
-https://www.walla.co.il/news/israel/383967567
-https://www.walla.co.il/news/israel/383967570
 https://hamal.co.il/main/השוטרים-זיהו-רכב-חשוד---וסיכלו-ניסיון-חיסול-בנצרת-295518
 https://hamal.co.il/main/תועד-יורה-מתוך-רכב-בנגב-תושב-רהט-נעצר-295519
 https://www.walla.co.il/news/politics/383967557
@@ -498,3 +495,6 @@ https://hamal.co.il/main/נאסא-מחלקת-חלקים-מהיקום-בחינם-
 https://www.walla.co.il/news/israel/383968080
 https://www.walla.co.il/news/world/383968081
 https://hamal.co.il/main/סוף-לסיגריות-האלקטרוניות-הממשלה-אישרה-את-המשך-קידום-החוק-296181
+https://www.walla.co.il/news/politics/383968069
+https://www.walla.co.il/news/world/383968086
+https://hamal.co.il/main/חלב-בלי-פרות-הגיע-למדפים-האם-הוא-בריא-יותר-מחלב-רגיל-המשקא-296182
