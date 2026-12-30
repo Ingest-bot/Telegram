@@ -1,6 +1,3 @@
-https://www.walla.co.il/news/politics/383968069
-https://www.walla.co.il/news/world/383968086
-https://hamal.co.il/main/חלב-בלי-פרות-הגיע-למדפים-האם-הוא-בריא-יותר-מחלב-רגיל-המשקא-296182
 https://hamal.co.il/main/עינב-צנגאוקר-נגד-ערוץ-14-נפלתם-על-האישה-הלא-נכונה-296186
 https://www.walla.co.il/news/israel/383968089
 https://hamal.co.il/main/בכיר-איראני-ארה״ב-פנתה-אלינו-בבקשה-לקיים-שיחות-ישירות-296190
@@ -498,3 +495,6 @@ https://www.walla.co.il/news/military/383968704
 https://www.walla.co.il/news/israel/383968705
 https://www.walla.co.il/news/world/383968706
 https://hamal.co.il/main/מבצע-נתיב-נקי-המנהל-האזרחי-החל-במבצע-אכיפה-נרחב-נגד-בניי-296829
+https://www.walla.co.il/news/politics/383968707
+https://www.walla.co.il/news/israel/383968708
+https://hamal.co.il/main/דריכות-גבוהה-בישראל-מחשש-למתקפה-איראנית-ושל-חיזבאללה-על-העור-296830
