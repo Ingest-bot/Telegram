@@ -1,5 +1,3 @@
-https://www.walla.co.il/news/military/383968047
-https://www.walla.co.il/news/israel/383968048
 https://www.walla.co.il/news/israel/383968050
 https://hamal.co.il/main/צעיר-בן-20-נפגע-באירוע-אלימות-בלוד-מצבו-קשה-296167
 https://www.walla.co.il/news/israel/383968052
@@ -498,3 +496,5 @@ https://hamal.co.il/main/דיווחים-ראשוניים-בלבנון-תקיפה
 https://www.walla.co.il/news/world/383968676
 https://hamal.co.il/main/צהל-תקף-משלוח-של-העברת-אמצעי-לחימה-בלבנון-שיועדו-לארגון-הט-296812
 https://hamal.co.il/main/כתב-אל-גזירה-האוטובוס-בלבנון-הגיע-ככל-הנראה-מסוריה-296813
+https://www.walla.co.il/news/politics/383968683
+https://hamal.co.il/main/ת-33-אשר-פונתה-למרכז-הרפואי-תל-השומר-כשמצבה-מוגדר-בינוני-ע-296814
