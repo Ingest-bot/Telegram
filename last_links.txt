@@ -1,7 +1,3 @@
-https://hamal.co.il/main/עדכון-לאירוע-בירושלים-נקבע-מותו-של-הגבר-שאותר-עם-פציעה-חודר-295992
-https://hamal.co.il/main/תעלומה-רפואית-האישה-שנכנסה-לתרדמת-חורף-במשך-30-שנה-295994
-https://hamal.co.il/main/הגולשים-לא-פספסו-הפרט-המוזר-בתמונה-של-טראמפ-ומלניה-295996
-https://hamal.co.il/main/תקיפה-בלבנון-וההשוואה-לנתניהו-איזנקוט-בעיני-התקשורת-העולמית-295999
 https://www.walla.co.il/news/military/383967922
 https://hamal.co.il/main/חג-המולד-בצפון-קוריאה-החגיגות-המפתיעות-לכבוד-סבתו-של-קים-296002
 https://hamal.co.il/main/לקראת-תקיפה-בלבנון-פורסמה-הודעת-פינוי-לתושבים-בא-נבי-שית-296004
@@ -498,3 +494,7 @@ https://www.walla.co.il/news/military/383968367
 https://www.walla.co.il/news/israel/383968515
 https://www.walla.co.il/news/israel/383968513
 https://www.walla.co.il/travel/news-travel/383968412
+https://www.walla.co.il/news/world/383968521
+https://www.walla.co.il/news/israel/383968530
+https://www.walla.co.il/news/world/383968531
+https://www.walla.co.il/news/world/383968533
