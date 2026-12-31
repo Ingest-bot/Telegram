@@ -1,6 +1,3 @@
-https://www.walla.co.il/news/israel/383968322
-https://www.walla.co.il/news/opinions/383968293
-https://www.walla.co.il/news/military/383968140
 https://www.walla.co.il/news/world/383968317
 https://www.walla.co.il/news/world/383968318
 https://hamal.co.il/main/שניים-נפצעו-בינוני-וקל-באירוי-ירי-ביפו-296495
@@ -498,3 +495,6 @@ https://www.walla.co.il/news/israel/383968932
 https://hamal.co.il/main/מצפון-עד-דרום-תיעוד-ההפגנה-הערב-בקריית-חיים-297054
 https://www.walla.co.il/news/world/383968934
 https://hamal.co.il/main/חשד-לניסיון-דריסה-בערד-משאית-נסעה-לעבר-מפגיני-ימין---אין-נפ-297055
+https://www.walla.co.il/news/world/383968936
+https://hamal.co.il/main/טראמפ-מאשר-קיבלתי-תדרוך-על-מידע-מודיעיני-ישראלי-בנוגע-לאיום-297056
+https://hamal.co.il/main/ח״כ-איתמר-בן-גביר-ירד-לחסום-את-הצומת-בנתניה-297057
