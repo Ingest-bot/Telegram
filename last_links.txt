@@ -1,8 +1,3 @@
-https://www.walla.co.il/news/israel/383968264
-https://www.walla.co.il/sheva/south-news/383968265
-https://www.walla.co.il/news/israel/383968266
-https://hamal.co.il/main/אפל-מוזילה-את-מחירי-האייפון-בישראל-עד-600-שקל-פחות-296331
-https://hamal.co.il/main/ניסה-לקדם-פיגוע-בהר-הבית-למרות-אזהרת-שבכ---ועונשו-הוחמר-296327
 https://hamal.co.il/main/האיום-מקובה-הכטב״מים-מאיראן-והיועצים-מטהרן-שהגיעו-לאי-296334
 https://hamal.co.il/main/מהפכת-הרובוטיקה-בצה״ל-מיליון-רחפנים-ו-10000-רובוטים-296340
 https://www.walla.co.il/news/law/383968271
@@ -498,3 +493,8 @@ https://www.walla.co.il/sheva/south-news/383968864
 https://www.walla.co.il/news/israel/383968865
 https://www.walla.co.il/news/world/383968866
 https://www.walla.co.il/news/politics/383968843
+https://www.walla.co.il/sheva/south-news/383968874
+https://www.walla.co.il/sheva/south-news/383968875
+https://www.walla.co.il/news/israel/383968877
+https://www.walla.co.il/news/israel/383968876
+https://www.walla.co.il/news/opinions/383968856
