@@ -1,7 +1,3 @@
-https://www.walla.co.il/news/world/383968317
-https://www.walla.co.il/news/world/383968318
-https://hamal.co.il/main/שניים-נפצעו-בינוני-וקל-באירוי-ירי-ביפו-296495
-https://hamal.co.il/main/אחרי-כמויות-הגשם-החריגות-החורף-עוד-לפנינו--התחזית-296498
 https://www.walla.co.il/news/politics/383968329
 https://hamal.co.il/main/רונאלדו-למנהיגי-העולם-אנחנו-חיים-בחרדה-הפסיקו-את-המלחמות-296501
 https://www.walla.co.il/news/israel/383968331
@@ -498,3 +494,7 @@ https://hamal.co.il/main/חשד-לניסיון-דריסה-בערד-משאית-נ
 https://www.walla.co.il/news/world/383968936
 https://hamal.co.il/main/טראמפ-מאשר-קיבלתי-תדרוך-על-מידע-מודיעיני-ישראלי-בנוגע-לאיום-297056
 https://hamal.co.il/main/ח״כ-איתמר-בן-גביר-ירד-לחסום-את-הצומת-בנתניה-297057
+https://www.walla.co.il/news/world/383968941
+https://www.walla.co.il/news/politics/383968942
+https://hamal.co.il/main/דובר-צהל-במסגרת-פעילות-המפקדה-הבין-ארגונית-בהובלת-מג״ב-אי-297058
+https://hamal.co.il/main/ם-על-צעיר-כבן-20-עם-חבלה-רב-מערכתית-ללא-סימני-חיים-וקובעים-297059
