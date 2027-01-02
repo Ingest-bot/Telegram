@@ -1,5 +1,3 @@
-https://www.walla.co.il/news/military/383968367
-https://www.walla.co.il/news/israel/383968515
 https://www.walla.co.il/news/israel/383968513
 https://www.walla.co.il/travel/news-travel/383968412
 https://www.walla.co.il/news/world/383968521
@@ -498,3 +496,5 @@ https://hamal.co.il/main/47-שנות-עימות-בכיר-אמריקני-מסבי
 https://hamal.co.il/main/סעודיה-יירטנו-שני-טילים-בליסטיים-ששוגרו-מאיראן-297324
 https://hamal.co.il/main/לאחר-לילה-של-תקיפות-עצימות-הרמטכל-ומפקד-סנטקום-קיימו-הערכת-297325
 https://www.walla.co.il/news/israel/383969087
+https://www.walla.co.il/news/israel/383969089
+https://hamal.co.il/main/גורם-ביטחוני-התקיפות-באיראן-יתרחבו-בשלב-הבא-297326
